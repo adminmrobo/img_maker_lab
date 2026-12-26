@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-26",
+ "run": 2,
+ "purpose": "시아 14장 다시 제작: 둥근 턱선, 나이 과장 방지",
+ "base_revision": "r1",
+ "inputs": [
+  "refs/base",
+  "prompts/ref/2026-12-26_02/jobs.jsonl"
+ ],
+ "labels": "labels/ref/2026-12-26_02",
+ "output": "refs/gallery/2026-12-26_02",
+ "tool": "ChatGPT 이미지 생성 기능(세부 모델 이름 미공개)",
+ "status": "받음, 14장 채택"
+}

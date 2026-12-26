@@ -1,0 +1,158 @@
+{
+ "id": "fewshot_584_haru",
+ "source_image": "fruitfly-lab-gpt-image-gallery/img/full/src_584_haru.webp",
+ "image_size": [
+  800,
+  1200
+ ],
+ "coordinate": "normalized_top_left",
+ "motion": {
+  "joints_coco17": {
+   "source": "auto (로컬 서버 막대 인형에서 읽음)",
+   "value": [
+    {
+     "name": "nose",
+     "xy": [
+      0.5,
+      0.2015
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_shoulder",
+     "xy": [
+      0.768,
+      0.4104
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_shoulder",
+     "xy": [
+      0.351,
+      0.3644
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_elbow",
+     "xy": [
+      0.7236,
+      0.681
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_elbow",
+     "xy": [
+      0.0529,
+      0.44
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_wrist",
+     "xy": [
+      0.72,
+      0.9236
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_wrist",
+     "xy": [
+      0.2584,
+      0.269
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_hip",
+     "xy": [
+      0.5433,
+      0.8076
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_hip",
+     "xy": [
+      0.2825,
+      0.7805
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_knee",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_knee",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_ankle",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ankle",
+     "xy": null,
+     "visible": false
+    }
+   ]
+  },
+  "shoulder_tilt_deg": {
+   "source": "computed",
+   "value": 9.4
+  },
+  "hip_tilt_deg": {
+   "source": "computed",
+   "value": 8.9
+  },
+  "joint_angles_deg": {
+   "source": "computed (화면 위 2차원 각도)",
+   "value": {
+    "right_elbow": 30,
+    "left_elbow": 174
+   }
+  },
+  "action": {
+   "source": "manual",
+   "value": "거리에 서서 머리 쪽으로 손을 올림"
+  },
+  "hands": {
+   "right": {
+    "source": "manual",
+    "value": "팔꿈치를 옆으로 벌려 귀 옆 머리에 댐"
+   },
+   "left": {
+    "source": "manual",
+    "value": "자연스럽게 내림"
+   }
+  }
+ },
+ "teaches": "팔꿈치가 어깨 높이로 벌어진 모양을 선 두 개로 나타낸다"
+}

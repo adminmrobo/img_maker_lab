@@ -1,0 +1,53 @@
+[
+ {
+  "key": "ref_teacher_27_face",
+  "alt": "작화선생 27세 얼굴 세 방향",
+  "refs": [
+   "refs/ref_teacher_25_face.png"
+  ],
+  "prompt": "Create one new image.\nCharacter face model sheet, wide 3:2.\nThe reference image is the approved model sheet of the same woman at 25. Keep everything identical: three views in one row (front, three-quarter toward the viewer's left, left-facing profile), layout, scale, chin-length navy-black bob, gray eyes, nose, lips, face shape, plain light-gray T-shirt, line art, colours and plain white background.\nChange only her age: she is now a 27-year-old adult woman, almost the same as at 25; only the upper eyelids are very slightly lower and the gaze a little calmer.\nSkin: clean, even skin tone with only the same simple soft shadow under the chin as in the reference. NO cheek shadow stripes, NO diagonal contour marks on the cheeks, NO hollow cheeks, NO lines or bags under the eyes, NO lines beside the mouth, NO wrinkles.\nJaw: the same smooth, softly rounded jaw and chin as in the reference; a gentle oval, not a pointed V-shape, not angular. Keep the natural soft volume of the cheeks.\nShow maturity only through subtle changes in the eyes and expression, not through signs of ageing. Keep her calm, intelligent look.\nShe must not look older than 27. She is clearly an adult, never childlike or teenage. Nothing is tucked into her hair: no pencil, no hairpin. No earrings.\nNo text, letters, numbers, labels or logos in the image. Not resembling any real person or famous character."
+ },
+ {
+  "key": "ref_teacher_30_face",
+  "alt": "작화선생 30세 얼굴 세 방향",
+  "refs": [
+   "refs/ref_teacher_25_face.png"
+  ],
+  "prompt": "Create one new image.\nCharacter face model sheet, wide 3:2.\nThe reference image is the approved model sheet of the same woman at 25. Keep everything identical: three views in one row (front, three-quarter toward the viewer's left, left-facing profile), layout, scale, chin-length navy-black bob, gray eyes, nose, lips, face shape, plain light-gray T-shirt, line art, colours and plain white background.\nChange only her age: she is now a 30-year-old adult woman, slightly more mature than at 25: eyes a little narrower with a soft, clean upper eyelid fold and a calm, settled gaze.\nSkin: clean, even skin tone with only the same simple soft shadow under the chin as in the reference. NO cheek shadow stripes, NO diagonal contour marks on the cheeks, NO hollow cheeks, NO lines or bags under the eyes, NO lines beside the mouth, NO wrinkles.\nJaw: the same smooth, softly rounded jaw and chin as in the reference; a gentle oval, not a pointed V-shape, not angular. Keep the natural soft volume of the cheeks.\nShow maturity only through subtle changes in the eyes and expression, not through signs of ageing. Keep her calm, intelligent look.\nShe must not look older than 30. She is clearly an adult, never childlike or teenage. Nothing is tucked into her hair: no pencil, no hairpin. No earrings.\nNo text, letters, numbers, labels or logos in the image. Not resembling any real person or famous character."
+ },
+ {
+  "key": "ref_teacher_33_face",
+  "alt": "작화선생 33세 얼굴 세 방향",
+  "refs": [
+   "refs/ref_teacher_25_face.png"
+  ],
+  "prompt": "Create one new image.\nCharacter face model sheet, wide 3:2.\nThe reference image is the approved model sheet of the same woman at 25. Keep everything identical: three views in one row (front, three-quarter toward the viewer's left, left-facing profile), layout, scale, chin-length navy-black bob, gray eyes, nose, lips, face shape, plain light-gray T-shirt, line art, colours and plain white background.\nChange only her age: she is now a 33-year-old adult woman, gently more mature than at 25, readable at a glance only through the eyes: narrower calm eyes and a clear soft upper eyelid fold.\nSkin: clean, even skin tone with only the same simple soft shadow under the chin as in the reference. NO cheek shadow stripes, NO diagonal contour marks on the cheeks, NO hollow cheeks, NO lines or bags under the eyes, NO lines beside the mouth, NO wrinkles.\nJaw: the same smooth, softly rounded jaw and chin as in the reference; a gentle oval, not a pointed V-shape, not angular. Keep the natural soft volume of the cheeks.\nShow maturity only through subtle changes in the eyes and expression, not through signs of ageing. Keep her calm, intelligent look.\nShe must not look older than 33. She is clearly an adult, never childlike or teenage. Nothing is tucked into her hair: no pencil, no hairpin. No earrings.\nNo text, letters, numbers, labels or logos in the image. Not resembling any real person or famous character."
+ },
+ {
+  "key": "ref_teacher_27_body",
+  "alt": "작화선생 27세 전신 세 방향",
+  "refs": [
+   "refs/ref_teacher_27_body.png",
+   "out/ref_teacher_27_face.png"
+  ],
+  "prompt": "Create one new image.\nCharacter full-body model sheet, wide 3:2.\nThe first reference image is the current full-body sheet of a 27-year-old adult woman. Keep everything identical: three full-body views in one row (front, three-quarter toward the viewer's left, back), layout, scale, height, body build and widths, pose, hands, chin-length navy-black bob, plain light-gray T-shirt, charcoal trousers, white sneakers, ground line, line art, colours and plain white background.\nChange only the face in the front and three-quarter views so that it matches the second reference image: clean even skin, no cheek shadow stripes, no lines under the eyes, softly rounded jaw.\nDo not make her slimmer, taller, younger or older. She is clearly an adult with adult proportions. Nothing is tucked into her hair: no pencil, no hairpin. No earrings.\nNo text, letters, numbers, labels or logos in the image. Not resembling any real person or famous character."
+ },
+ {
+  "key": "ref_teacher_30_body",
+  "alt": "작화선생 30세 전신 세 방향",
+  "refs": [
+   "refs/ref_teacher_30_body.png",
+   "out/ref_teacher_30_face.png"
+  ],
+  "prompt": "Create one new image.\nCharacter full-body model sheet, wide 3:2.\nThe first reference image is the current full-body sheet of a 30-year-old adult woman. Keep everything identical: three full-body views in one row (front, three-quarter toward the viewer's left, back), layout, scale, height, body build and widths, pose, hands, chin-length navy-black bob, plain light-gray T-shirt, charcoal trousers, white sneakers, ground line, line art, colours and plain white background.\nChange only the face in the front and three-quarter views so that it matches the second reference image: clean even skin, no cheek shadow stripes, no lines under the eyes, softly rounded jaw.\nDo not make her slimmer, taller, younger or older. She is clearly an adult with adult proportions. Nothing is tucked into her hair: no pencil, no hairpin. No earrings.\nNo text, letters, numbers, labels or logos in the image. Not resembling any real person or famous character."
+ },
+ {
+  "key": "ref_teacher_33_body",
+  "alt": "작화선생 33세 전신 세 방향",
+  "refs": [
+   "refs/ref_teacher_33_body.png",
+   "out/ref_teacher_33_face.png"
+  ],
+  "prompt": "Create one new image.\nCharacter full-body model sheet, wide 3:2.\nThe first reference image is the current full-body sheet of a 33-year-old adult woman. Keep everything identical: three full-body views in one row (front, three-quarter toward the viewer's left, back), layout, scale, height, body build and widths, pose, hands, chin-length navy-black bob, plain light-gray T-shirt, charcoal trousers, white sneakers, ground line, line art, colours and plain white background.\nChange only the face in the front and three-quarter views so that it matches the second reference image: clean even skin, no cheek shadow stripes, no lines under the eyes, softly rounded jaw.\nDo not make her slimmer, taller, younger or older. She is clearly an adult with adult proportions. Nothing is tucked into her hair: no pencil, no hairpin. No earrings.\nNo text, letters, numbers, labels or logos in the image. Not resembling any real person or famous character."
+ }
+]

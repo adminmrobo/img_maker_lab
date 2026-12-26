@@ -1,0 +1,2367 @@
+{
+ "note": "design_input = 그림을 만들기 전에 정한 목표값. 완성 후 잰 값은 measured에 따로 적는다. 키, 등신, 너비 비율은 예시값. 너비 비율은 같은 인물의 25세를 1.00으로 둔 값.",
+ "items": [
+  {
+   "id": "ref_haru_20_face",
+   "file": "ref_haru_20_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 20,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_20_body",
+   "file": "ref_haru_20_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 20,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 168,
+    "trouser_width_vs_25": 0.982,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_23_face",
+   "file": "ref_haru_23_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 23,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_23_body",
+   "file": "ref_haru_23_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 23,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 170,
+    "trouser_width_vs_25": 0.994,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_25_face",
+   "file": "ref_haru_25_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_25_body",
+   "file": "ref_haru_25_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 171,
+    "trouser_width_vs_25": 1.0,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_27_face",
+   "file": "ref_haru_27_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 27,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "눈매가 조금 가늘어짐",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_27_body",
+   "file": "ref_haru_27_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 27,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "눈매가 조금 가늘어짐",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 175,
+    "trouser_width_vs_25": 1.023,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_30_face",
+   "file": "ref_haru_30_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 30,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "눈매가 조금 가늘고 차분함",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_30_body",
+   "file": "ref_haru_30_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 30,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "눈매가 조금 가늘고 차분함",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 185,
+    "trouser_width_vs_25": 1.082,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_33_face",
+   "file": "ref_haru_33_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 33,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "눈매가 뚜렷이 가늘고 차분함",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_haru_33_body",
+   "file": "ref_haru_33_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 33,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "눈매가 뚜렷이 가늘고 차분함",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 199,
+    "trouser_width_vs_25": 1.164,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "hair_state": "buns"
+   }
+  },
+  {
+   "id": "ref_sia_20_face",
+   "file": "ref_sia_20_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 20,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "다 자란 성인 얼굴, 매끈한 피부, 단단한 턱선",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_20_body",
+   "file": "ref_sia_20_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 20,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "다 자란 성인 얼굴, 매끈한 피부, 단단한 턱선",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": {
+    "figure_height_px": 992,
+    "sleeve_width_px": 210,
+    "sleeve_width_vs_25": 0.97,
+    "heads_tall": 6.8,
+    "source": "computed"
+   },
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_23_face",
+   "file": "ref_sia_23_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 23,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "볼이 조금 갸름해지고 턱선이 분명함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_23_body",
+   "file": "ref_sia_23_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 23,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "볼이 조금 갸름해지고 턱선이 분명함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_25_face",
+   "file": "ref_sia_25_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "볼이 갸름하고 턱선과 콧대가 또렷함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_25_body",
+   "file": "ref_sia_25_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "볼이 갸름하고 턱선과 콧대가 또렷함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": {
+    "figure_height_px": 992,
+    "sleeve_width_px": 216,
+    "sleeve_width_vs_25": 1.0,
+    "heads_tall": 6.8,
+    "source": "computed"
+   },
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_27_face",
+   "file": "ref_sia_27_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 27,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "광대가 드러나기 시작하고 눈이 조금 가늘어짐",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_27_body",
+   "file": "ref_sia_27_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 27,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "광대가 드러나기 시작하고 눈이 조금 가늘어짐",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_30_face",
+   "file": "ref_sia_30_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 30,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "광대와 턱선이 또렷하고 눈매가 차분함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_30_body",
+   "file": "ref_sia_30_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 30,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "광대와 턱선이 또렷하고 눈매가 차분함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_33_face",
+   "file": "ref_sia_33_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 33,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "광대가 뚜렷하고 눈 밑 선이 아주 옅게 보임",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_sia_33_body",
+   "file": "ref_sia_33_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 33,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "광대가 뚜렷하고 눈 밑 선이 아주 옅게 보임",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": {
+    "figure_height_px": 992,
+    "sleeve_width_px": 224,
+    "sleeve_width_vs_25": 1.04,
+    "heads_tall": 6.8,
+    "source": "computed"
+   },
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "default",
+   "optional": {
+    "earrings": true
+   }
+  },
+  {
+   "id": "ref_moa_20_face",
+   "file": "ref_moa_20_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 20,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_20_body",
+   "file": "ref_moa_20_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 20,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 181,
+    "trouser_width_vs_25": 0.984,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_23_face",
+   "file": "ref_moa_23_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 23,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_23_body",
+   "file": "ref_moa_23_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 23,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 182,
+    "trouser_width_vs_25": 0.989,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_25_face",
+   "file": "ref_moa_25_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_25_body",
+   "file": "ref_moa_25_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 184,
+    "trouser_width_vs_25": 1.0,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_27_face",
+   "file": "ref_moa_27_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 27,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "눈매가 조금 가늘어짐",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_27_body",
+   "file": "ref_moa_27_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 27,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "눈매가 조금 가늘어짐",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 188,
+    "trouser_width_vs_25": 1.022,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_30_face",
+   "file": "ref_moa_30_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 30,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "눈매가 가늘고 차분함",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_30_body",
+   "file": "ref_moa_30_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 30,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "눈매가 가늘고 차분함",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 200,
+    "trouser_width_vs_25": 1.087,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_33_face",
+   "file": "ref_moa_33_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 33,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "눈 밑과 입가에 옅은 선",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_moa_33_body",
+   "file": "ref_moa_33_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 33,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "눈 밑과 입가에 옅은 선",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 199,
+    "trouser_width_vs_25": 1.082,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {
+    "ribbon": true
+   }
+  },
+  {
+   "id": "ref_teacher_20_face",
+   "file": "ref_teacher_20_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 20,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_20_body",
+   "file": "ref_teacher_20_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 20,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "다 자란 성인 골격, 마른 편, 근육이 가벼움",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.98,
+    "waist": 0.96,
+    "hip": 0.97
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 180,
+    "trouser_width_vs_25": 0.994,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_23_face",
+   "file": "ref_teacher_23_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 23,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_23_body",
+   "file": "ref_teacher_23_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 23,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "25세와 거의 같음",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "25세보다 몸통이 아주 조금 가늘고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 0.99,
+    "waist": 0.98,
+    "hip": 0.99
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 180,
+    "trouser_width_vs_25": 0.994,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_25_face",
+   "file": "ref_teacher_25_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_25_body",
+   "file": "ref_teacher_25_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 181,
+    "trouser_width_vs_25": 1.0,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_27_face",
+   "file": "ref_teacher_27_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 27,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "볼에 옅은 음영",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_03을 쓴다)",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_27_body",
+   "file": "ref_teacher_27_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 27,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "볼에 옅은 음영",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 183,
+    "trouser_width_vs_25": 1.011,
+    "source": "computed"
+   },
+   "review_status": "superseded (2026-12-26_03을 쓴다)",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_30_face",
+   "file": "ref_teacher_30_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 30,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "볼 음영과 눈 밑 선이 다소 강함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_03을 쓴다)",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_30_body",
+   "file": "ref_teacher_30_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 30,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "볼 음영과 눈 밑 선이 다소 강함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 193,
+    "trouser_width_vs_25": 1.066,
+    "source": "computed"
+   },
+   "review_status": "superseded (2026-12-26_03을 쓴다)",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_33_face",
+   "file": "ref_teacher_33_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 33,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "볼 음영, 눈 밑 선, 입가 선이 뚜렷함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_03을 쓴다)",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_33_body",
+   "file": "ref_teacher_33_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 33,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 광대가 보임",
+   "age_features": "볼 음영, 눈 밑 선, 입가 선이 뚜렷함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 202,
+    "trouser_width_vs_25": 1.116,
+    "source": "computed"
+   },
+   "review_status": "superseded (2026-12-26_03을 쓴다)",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_sia_25_noearring_face",
+   "file": "ref_sia_25_noearring_face.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "볼이 갸름하고 턱선과 콧대가 또렷함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "noearring",
+   "optional": {
+    "earrings": false
+   }
+  },
+  {
+   "id": "ref_sia_25_noearring_body",
+   "file": "ref_sia_25_noearring_body.png",
+   "character": "sia",
+   "name_ko": "시아",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "긴 흑발 생머리",
+    "옆으로 넘긴 앞머리",
+    "회색 눈",
+    "은색 물방울 귀걸이"
+   ],
+   "removed": [],
+   "face_shape": "갸름하고 턱선이 또렷함",
+   "age_features": "볼이 갸름하고 턱선과 콧대가 또렷함",
+   "height_cm_example": 168,
+   "heads_tall_target": 7.2,
+   "shoulders": "조금 좁고 반듯한 어깨",
+   "build": "키가 크고 날씬한 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "design_input",
+   "measured": null,
+   "review_status": "superseded (2026-12-26_02를 쓴다)",
+   "variant": "noearring",
+   "optional": {
+    "earrings": false
+   }
+  },
+  {
+   "id": "ref_haru_25_hairdown_face",
+   "file": "ref_haru_25_hairdown_face.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "hairdown",
+   "optional": {
+    "hair_state": "down"
+   },
+   "note": "정수리의 한 가닥(더듬이 모양 머리)도 없음"
+  },
+  {
+   "id": "ref_haru_25_hairdown_body",
+   "file": "ref_haru_25_hairdown_body.png",
+   "character": "haru",
+   "name_ko": "하루",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "분홍 긴 머리",
+    "번 2개",
+    "앞머리 가운데 남색 줄",
+    "파란 눈"
+   ],
+   "removed": [],
+   "face_shape": "부드러운 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 163,
+   "heads_tall_target": 7.0,
+   "shoulders": "보통 어깨",
+   "build": "가볍고 활동적인 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "hairdown",
+   "optional": {
+    "hair_state": "down"
+   },
+   "note": "정수리의 한 가닥(더듬이 모양 머리)도 없음"
+  },
+  {
+   "id": "ref_moa_25_noribbon_face",
+   "file": "ref_moa_25_noribbon_face.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 25,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "noribbon",
+   "optional": {
+    "ribbon": false
+   }
+  },
+  {
+   "id": "ref_moa_25_noribbon_body",
+   "file": "ref_moa_25_noribbon_body.png",
+   "character": "moa",
+   "name_ko": "모아",
+   "age": 25,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "애시 베이지 긴 웨이브 머리",
+    "호박색 눈",
+    "왼쪽 귀 위 흰 리본"
+   ],
+   "removed": [
+    "흰 프릴 머리띠"
+   ],
+   "face_shape": "둥근 달걀형",
+   "age_features": "기준 얼굴",
+   "height_cm_example": 160,
+   "heads_tall_target": 6.8,
+   "shoulders": "둥근 어깨",
+   "build": "부드러운 보통 체격",
+   "build_at_age": "기준 체형, 균형 잡히고 탄탄함",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.0,
+    "waist": 1.0,
+    "hip": 1.0
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "noribbon",
+   "optional": {
+    "ribbon": false
+   }
+  }
+ ]
+}

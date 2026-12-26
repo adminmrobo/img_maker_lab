@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-26",
+ "run": 1,
+ "purpose": "인물 없는 화풍 이미지 11장(G01~G11)",
+ "base_revision": null,
+ "inputs": [
+  "prompts/style/2026-12-26/style_layout.png"
+ ],
+ "labels": "labels/style/2026-12-26",
+ "output": "refs/style/2026-12-26",
+ "status": "11장 모두 받음, 채택. G08은 장식 문양, G06은 창밖 눈, G09는 꽃잎 추가가 있음",
+ "tool": "ChatGPT 이미지 생성 기능(세부 모델명 미확인)"
+}

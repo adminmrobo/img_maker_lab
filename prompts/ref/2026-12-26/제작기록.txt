@@ -1,0 +1,68 @@
+제작일: 2026-12-26
+제작 도구: ChatGPT 이미지 생성 기능 (세부 모델 명칭 미공개)
+누적 완료: 58/58장
+제작 방법: 지정된 참고 그림을 기재 순서대로 입력하여 한 장씩 생성. 코드로 이미지 생성·합성·편집하지 않음.
+대상: 1–58번 전체 58장
+시아 9장, 하루 14장, 모아 14장, 작화선생 12장, 화풍 9장.
+하루·모아: 사용자 피드백에 따라 나이 과장 방지 및 부드러운 턱선 유지 지시를 원문 프롬프트 끝에 추가. 나머지 작화선생과 화풍은 원문 프롬프트 그대로 생성. 모든 화풍은 refs/style_layout.png 단독 참고.
+검토: 인접 연령별 외형·체형 차이가 작고 일부 턱선·광대 및 눈가 음영이 남음. 세부 차이는 진행표에 기록. 54번은 재시도 후에도 눈처럼 보이는 지면 표현 남음. 일부 화풍의 구체 광택, 꽃잎 및 술 머리에서 미세 차이 있음. 색상 비율 등의 수치는 정확히 검증하지 않음.
+
+파일 목록:
+001 out/ref_sia_25_noearring_face.png 1536×1024
+002 out/ref_sia_25_noearring_body.png 1536×1024
+003 out/ref_sia_33_face.png 1536×1024
+004 out/ref_sia_23_face.png 1536×1024
+005 out/ref_sia_23_body.png 1536×1024
+006 out/ref_sia_27_face.png 1536×1024
+007 out/ref_sia_27_body.png 1536×1024
+008 out/ref_sia_30_face.png 1536×1024
+009 out/ref_sia_30_body.png 1536×1024
+010 out/ref_haru_25_face.png 1536×1024
+011 out/ref_haru_25_body.png 1536×1024
+012 out/ref_haru_25_hairdown_face.png 1536×1024
+013 out/ref_haru_25_hairdown_body.png 1536×1024
+014 out/ref_haru_20_face.png 1536×1024
+015 out/ref_haru_20_body.png 1536×1024
+016 out/ref_haru_33_face.png 1536×1024
+017 out/ref_haru_33_body.png 1536×1024
+018 out/ref_haru_23_face.png 1536×1024
+019 out/ref_haru_23_body.png 1536×1024
+020 out/ref_haru_27_face.png 1536×1024
+021 out/ref_haru_27_body.png 1536×1024
+022 out/ref_haru_30_face.png 1536×1024
+023 out/ref_haru_30_body.png 1536×1024
+024 out/ref_moa_25_face.png 1536×1024
+025 out/ref_moa_25_body.png 1536×1024
+026 out/ref_moa_25_noribbon_face.png 1536×1024
+027 out/ref_moa_25_noribbon_body.png 1536×1024
+028 out/ref_moa_20_face.png 1536×1024
+029 out/ref_moa_20_body.png 1536×1024
+030 out/ref_moa_33_face.png 1536×1024
+031 out/ref_moa_33_body.png 1536×1024
+032 out/ref_moa_23_face.png 1536×1024
+033 out/ref_moa_23_body.png 1536×1024
+034 out/ref_moa_27_face.png 1536×1024
+035 out/ref_moa_27_body.png 1536×1024
+036 out/ref_moa_30_face.png 1536×1024
+037 out/ref_moa_30_body.png 1536×1024
+038 out/ref_teacher_25_face.png 1536×1024
+039 out/ref_teacher_25_body.png 1536×1024
+040 out/ref_teacher_20_face.png 1536×1024
+041 out/ref_teacher_20_body.png 1536×1024
+042 out/ref_teacher_33_face.png 1536×1024
+043 out/ref_teacher_33_body.png 1536×1024
+044 out/ref_teacher_23_face.png 1536×1024
+045 out/ref_teacher_23_body.png 1536×1024
+046 out/ref_teacher_27_face.png 1536×1024
+047 out/ref_teacher_27_body.png 1536×1024
+048 out/ref_teacher_30_face.png 1536×1024
+049 out/ref_teacher_30_body.png 1536×1024
+050 out/style_G01.png 1254×1254
+051 out/style_G03.png 1254×1254
+052 out/style_G04.png 1254×1254
+053 out/style_G05.png 1254×1254
+054 out/style_G06.png 1254×1254
+055 out/style_G07.png 1254×1254
+056 out/style_G09.png 1254×1254
+057 out/style_G10.png 1254×1254
+058 out/style_G11.png 1254×1254

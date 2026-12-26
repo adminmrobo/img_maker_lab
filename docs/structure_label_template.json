@@ -1,0 +1,321 @@
+{
+ "schema_version": "0.1",
+ "id": "",
+ "character": "",
+ "image": "",
+ "image_size": [
+  null,
+  null
+ ],
+ "coordinate": "normalized_top_left",
+ "body": {
+  "ref_id": "",
+  "ref_age": {
+   "value": null,
+   "source": "design"
+  },
+  "heads_tall": {
+   "value": null,
+   "source": "computed"
+  },
+  "width_over_height": {
+   "shoulder": {
+    "value": null,
+    "source": "computed"
+   },
+   "waist": {
+    "value": null,
+    "source": "computed"
+   },
+   "hip": {
+    "value": null,
+    "source": "computed"
+   }
+  },
+  "build": {
+   "value": null,
+   "source": "design"
+  },
+  "optional": {
+   "hair_state": null,
+   "earrings": null,
+   "ribbon": null
+  }
+ },
+ "face": {
+  "visible": true,
+  "points": {
+   "outline": {
+    "value": [],
+    "source": "manual"
+   },
+   "center_line": {
+    "value": [],
+    "source": "manual"
+   },
+   "eye_line": {
+    "value": [],
+    "source": "manual"
+   },
+   "eye_right": {
+    "value": [],
+    "source": "manual"
+   },
+   "eye_left": {
+    "value": [],
+    "source": "manual"
+   },
+   "iris_right": {
+    "value": [],
+    "source": "manual"
+   },
+   "iris_left": {
+    "value": [],
+    "source": "manual"
+   },
+   "brow_right": {
+    "value": [],
+    "source": "manual"
+   },
+   "brow_left": {
+    "value": [],
+    "source": "manual"
+   },
+   "nose": {
+    "value": [],
+    "source": "manual"
+   },
+   "mouth": {
+    "value": [],
+    "source": "manual"
+   },
+   "ear_right": {
+    "value": [],
+    "source": "manual"
+   },
+   "ear_left": {
+    "value": [],
+    "source": "manual"
+   },
+   "hair_mass": {
+    "value": [],
+    "source": "manual"
+   }
+  },
+  "head_angle_deg": {
+   "yaw": {
+    "value": null,
+    "source": "manual"
+   },
+   "pitch": {
+    "value": null,
+    "source": "manual"
+   },
+   "roll": {
+    "value": null,
+    "source": "computed"
+   }
+  },
+  "measure": {
+   "eye_height_ratio": {
+    "value": null,
+    "source": "computed"
+   },
+   "eye_gap_over_eye_width": {
+    "value": null,
+    "source": "computed"
+   },
+   "thirds": {
+    "value": null,
+    "source": "computed"
+   },
+   "brow_angle_right": {
+    "value": null,
+    "source": "computed"
+   },
+   "brow_angle_left": {
+    "value": null,
+    "source": "computed"
+   },
+   "eye_height_over_width": {
+    "value": null,
+    "source": "computed"
+   },
+   "mouth_width_over_face": {
+    "value": null,
+    "source": "computed"
+   }
+  },
+  "gaze": {
+   "value": null,
+   "source": "manual"
+  },
+  "expression": {
+   "value": null,
+   "source": "manual"
+  },
+  "intensity_pct": {
+   "value": null,
+   "source": "manual"
+  }
+ },
+ "motion": {
+  "joints_coco17": {
+   "value": [],
+   "source": "auto"
+  },
+  "line_of_action": {
+   "value": [],
+   "source": "manual"
+  },
+  "center_of_mass": {
+   "value": null,
+   "source": "computed"
+  },
+  "support_points": {
+   "value": [],
+   "source": "manual"
+  },
+  "weight_leg": {
+   "value": null,
+   "source": "manual"
+  },
+  "force_arrows": {
+   "value": [],
+   "source": "manual"
+  },
+  "shoulder_tilt_deg": {
+   "value": null,
+   "source": "computed"
+  },
+  "hip_tilt_deg": {
+   "value": null,
+   "source": "computed"
+  },
+  "joint_angles_deg": {
+   "value": {},
+   "source": "computed"
+  },
+  "hands": {
+   "right": {
+    "value": null,
+    "source": "manual"
+   },
+   "left": {
+    "value": null,
+    "source": "manual"
+   }
+  },
+  "action": {
+   "value": null,
+   "source": "manual"
+  }
+ },
+ "composition": {
+  "shot": {
+   "value": null,
+   "source": "manual"
+  },
+  "camera_yaw_deg": {
+   "value": null,
+   "source": "manual"
+  },
+  "camera_pitch_deg": {
+   "value": null,
+   "source": "manual"
+  },
+  "person_box": {
+   "value": [],
+   "source": "computed"
+  },
+  "face_third": {
+   "value": null,
+   "source": "computed"
+  },
+  "person_height_ratio": {
+   "value": null,
+   "source": "computed"
+  },
+  "person_width_ratio": {
+   "value": null,
+   "source": "computed"
+  },
+  "horizon_y": {
+   "value": null,
+   "source": "manual"
+  },
+  "vanishing_points": {
+   "value": [],
+   "source": "manual"
+  },
+  "empty_area": {
+   "value": [],
+   "source": "manual"
+  }
+ },
+ "scene": {
+  "place": {
+   "value": null,
+   "source": "manual"
+  },
+  "ground": {
+   "polygon": {
+    "value": [],
+    "source": "manual"
+   },
+   "type": {
+    "value": null,
+    "source": "manual"
+   }
+  },
+  "objects": [
+   {
+    "id": "o1",
+    "name": "",
+    "layer": "foreground|midground|background",
+    "outline": [],
+    "source": "manual"
+   }
+  ],
+  "relations": [
+   {
+    "subject": "",
+    "relation": "",
+    "object": "",
+    "contact": [
+     null,
+     null
+    ],
+    "source": "manual"
+   }
+  ]
+ },
+ "light_cloth": {
+  "light_direction": {
+   "value": null,
+   "source": "manual"
+  },
+  "light_color": {
+   "value": null,
+   "source": "manual"
+  },
+  "wind_direction": {
+   "value": null,
+   "source": "manual"
+  },
+  "garments": [
+   {
+    "name": "",
+    "length": "",
+    "fit": "",
+    "material": "",
+    "hang_points": []
+   }
+  ]
+ },
+ "review": {
+  "status": "pending",
+  "checked_by": "",
+  "note": ""
+ }
+}

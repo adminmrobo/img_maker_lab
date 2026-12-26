@@ -1,0 +1,1 @@
+{"date":"2026-12-26","run":1,"purpose":"동작 구조도 few-shot 예시 8쌍","base_revision":null,"inputs":["로컬 막대 인형 refs/pose (회원님 제공, 196장 가운데 8장)","fruitfly-lab-gpt-image-gallery/img/full"],"output":"fewshot/pose/2026-12-26","status":"완료"}

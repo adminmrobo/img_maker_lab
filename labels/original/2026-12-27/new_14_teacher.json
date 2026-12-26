@@ -1,0 +1,297 @@
+{
+ "schema_version": "0.2",
+ "id": "new_14_teacher",
+ "image": "originals/2026-12-27/new_14_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "full",
+   "ko": "전신",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "down",
+   "ko": "아래",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.2569,
+     0.0189,
+     0.8927,
+     0.9787
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4821,
+       0.1335
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5037,
+       0.1122
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4612,
+       0.1181
+      ],
+      "confidence": 0.912,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5615,
+       0.1053
+      ],
+      "confidence": 0.986,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6172,
+       0.2052
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.4344,
+       0.2142
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.6551,
+       0.3398
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3765,
+       0.3308
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.761,
+       0.4056
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.3023,
+       0.2764
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5125,
+       0.4292
+      ],
+      "confidence": 1.0,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4043,
+       0.4301
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.4801,
+       0.6407
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.4308,
+       0.6369
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": [
+       0.4683,
+       0.8592
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "right_ankle",
+      "xy": [
+       0.4715,
+       0.8432
+      ],
+      "confidence": 0.983,
+      "visible": true
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 61,
+     "left_elbow": 144,
+     "right_knee": 177,
+     "left_knee": 176
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 4.2,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 0.7,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4821,
+     0.1335
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.96,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.636,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "복사기 앞에서 서류 확인",
+  "source": "design"
+ },
+ "background": {
+  "value": "흰 사무실의 복사기 앞",
+  "source": "design"
+ },
+ "outfit": {
+  "value": "흰 블라우스, 몸에 맞는 남색 치마 정장",
+  "source": "design"
+ },
+ "expression": {
+  "value": "골똘함",
+  "intensity_percent": 35,
+  "source": "design"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#d0c1c3",
+    "ratio": 0.293
+   },
+   {
+    "hex": "#ded0d1",
+    "ratio": 0.277
+   },
+   {
+    "hex": "#7b757f",
+    "ratio": 0.158
+   },
+   {
+    "hex": "#e2dce0",
+    "ratio": 0.154
+   },
+   {
+    "hex": "#e9eaec",
+    "ratio": 0.118
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.792,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.107,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "new",
+  "edit_after": null
+ },
+ "review_note": null
+}

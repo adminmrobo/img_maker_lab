@@ -1,0 +1,164 @@
+{
+ "id": "fewshot_556_sia",
+ "source_image": "fruitfly-lab-gpt-image-gallery/img/full/src_556_sia.webp",
+ "image_size": [
+  800,
+  1200
+ ],
+ "coordinate": "normalized_top_left",
+ "motion": {
+  "joints_coco17": {
+   "source": "auto (로컬 서버 막대 인형에서 읽음)",
+   "value": [
+    {
+     "name": "nose",
+     "xy": [
+      0.5517,
+      0.232
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_shoulder",
+     "xy": [
+      0.744,
+      0.3882
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_shoulder",
+     "xy": [
+      0.4279,
+      0.403
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_elbow",
+     "xy": [
+      0.6202,
+      0.653
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_elbow",
+     "xy": [
+      0.3642,
+      0.6785
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_wrist",
+     "xy": [
+      0.3389,
+      0.5609
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_wrist",
+     "xy": [
+      0.2644,
+      0.5848
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_hip",
+     "xy": [
+      0.7139,
+      0.8455
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_hip",
+     "xy": [
+      0.4675,
+      0.8364
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_knee",
+     "xy": [
+      0.2885,
+      0.9951
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_knee",
+     "xy": [
+      0.1274,
+      0.9926
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_ankle",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ankle",
+     "xy": null,
+     "visible": false
+    }
+   ]
+  },
+  "shoulder_tilt_deg": {
+   "source": "computed",
+   "value": -4.0
+  },
+  "hip_tilt_deg": {
+   "source": "computed",
+   "value": 3.2
+  },
+  "joint_angles_deg": {
+   "source": "computed (화면 위 2차원 각도)",
+   "value": {
+    "right_elbow": 44,
+    "left_elbow": 81
+   }
+  },
+  "action": {
+   "source": "manual",
+   "value": "카페 의자에 앉아 휴대폰을 듦"
+  },
+  "hands": {
+   "right": {
+    "source": "manual",
+    "value": "굽혀 휴대폰을 듦"
+   },
+   "left": {
+    "source": "manual",
+    "value": "몸 앞을 지나 휴대폰 아래를 받침"
+   }
+  }
+ },
+ "teaches": "한 팔이 몸 앞을 가로지르면 선이 몸통 위로 지나간다"
+}

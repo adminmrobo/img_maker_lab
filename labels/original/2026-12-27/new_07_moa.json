@@ -1,0 +1,292 @@
+{
+ "schema_version": "0.2",
+ "id": "new_07_moa",
+ "image": "originals/2026-12-27/new_07_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.1125,
+     0.036,
+     0.8466,
+     0.9947
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4795,
+       0.2181
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5245,
+       0.1874
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4233,
+       0.1978
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6034,
+       0.2073
+      ],
+      "confidence": 0.913,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3678,
+       0.2284
+      ],
+      "confidence": 0.699,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6779,
+       0.3884
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3668,
+       0.3638
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7032,
+       0.6109
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.1667,
+       0.4337
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.5618,
+       0.6454
+      ],
+      "confidence": 0.976,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2879,
+       0.2839
+      ],
+      "confidence": 0.978,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5833,
+       0.7284
+      ],
+      "confidence": 0.978,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3969,
+       0.7145
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.5331,
+       0.9363
+      ],
+      "confidence": 0.459,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.3881,
+       0.9294
+      ],
+      "confidence": 0.486,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 34,
+     "left_elbow": 106
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -6.8,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -6.4,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4795,
+     0.2181
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.959,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.734,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "벚꽃 정원의 산책",
+  "source": "design"
+ },
+ "background": {
+  "value": "벚꽃이 핀 정원과 연못",
+  "source": "design"
+ },
+ "outfit": {
+  "value": "어깨끈이 가는 분홍 레이스 원피스, 꽃바구니",
+  "source": "design"
+ },
+ "expression": {
+  "value": "환한 웃음",
+  "intensity_percent": 70,
+  "source": "design"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#b49483",
+    "ratio": 0.241
+   },
+   {
+    "hex": "#85705d",
+    "ratio": 0.239
+   },
+   {
+    "hex": "#d9aea0",
+    "ratio": 0.226
+   },
+   {
+    "hex": "#ebc3b4",
+    "ratio": 0.185
+   },
+   {
+    "hex": "#f6dbcc",
+    "ratio": 0.11
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.761,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.259,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "new",
+  "edit_after": null
+ },
+ "review_note": null
+}

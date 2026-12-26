@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "new_35_sia",
+ "image": "originals/2026-12-27/new_35_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0003,
+     0.0708,
+     0.9992,
+     0.8994
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5058,
+       0.3257
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5664,
+       0.2816
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4445,
+       0.2812
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6461,
+       0.2919
+      ],
+      "confidence": 0.848,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3674,
+       0.2926
+      ],
+      "confidence": 0.814,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7582,
+       0.4838
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2582,
+       0.4863
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.965,
+       0.7984
+      ],
+      "confidence": 0.923,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.041,
+       0.7891
+      ],
+      "confidence": 0.892,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8109,
+       0.6951
+      ],
+      "confidence": 0.951,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1786,
+       0.676
+      ],
+      "confidence": 0.937,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6491,
+       0.9288
+      ],
+      "confidence": 0.433,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3454,
+       0.933
+      ],
+      "confidence": 0.405,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 13,
+     "left_elbow": 21
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 0.4,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 1.2,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5058,
+     0.3257
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.829,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.999,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "보랏빛 서재의 점술가",
+  "source": "design"
+ },
+ "background": {
+  "value": "보라색 휘장과 별 장식의 방",
+  "source": "design"
+ },
+ "outfit": {
+  "value": "연보라 긴 로브, 짙은 보라 숄",
+  "source": "design"
+ },
+ "expression": {
+  "value": "비밀스러움",
+  "intensity_percent": 45,
+  "source": "design"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#d2a0a1",
+    "ratio": 0.226
+   },
+   {
+    "hex": "#83576d",
+    "ratio": 0.223
+   },
+   {
+    "hex": "#332135",
+    "ratio": 0.207
+   },
+   {
+    "hex": "#5b3954",
+    "ratio": 0.175
+   },
+   {
+    "hex": "#462e42",
+    "ratio": 0.169
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.473,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.361,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "new",
+  "edit_after": null
+ },
+ "review_note": null
+}

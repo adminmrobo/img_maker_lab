@@ -1,0 +1,172 @@
+{
+ "id": "fewshot_561_sia",
+ "source_image": "fruitfly-lab-gpt-image-gallery/img/full/src_561_sia.webp",
+ "image_size": [
+  800,
+  1200
+ ],
+ "coordinate": "normalized_top_left",
+ "motion": {
+  "joints_coco17": {
+   "source": "auto (로컬 서버 막대 인형에서 읽음)",
+   "value": [
+    {
+     "name": "nose",
+     "xy": [
+      0.5084,
+      0.1185
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_shoulder",
+     "xy": [
+      0.6466,
+      0.2032
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_shoulder",
+     "xy": [
+      0.4327,
+      0.2089
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_elbow",
+     "xy": [
+      0.6875,
+      0.3463
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_elbow",
+     "xy": [
+      0.3834,
+      0.3446
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_wrist",
+     "xy": [
+      0.7284,
+      0.255
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_wrist",
+     "xy": [
+      0.2969,
+      0.4548
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_hip",
+     "xy": [
+      0.6046,
+      0.4828
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_hip",
+     "xy": [
+      0.4688,
+      0.4762
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_knee",
+     "xy": [
+      0.5012,
+      0.6703
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_knee",
+     "xy": [
+      0.5252,
+      0.6654
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_ankle",
+     "xy": [
+      0.387,
+      0.8265
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_ankle",
+     "xy": [
+      0.5565,
+      0.8882
+     ],
+     "visible": true
+    }
+   ]
+  },
+  "shoulder_tilt_deg": {
+   "source": "computed",
+   "value": -2.3
+  },
+  "hip_tilt_deg": {
+   "source": "computed",
+   "value": 4.2
+  },
+  "joint_angles_deg": {
+   "source": "computed (화면 위 2차원 각도)",
+   "value": {
+    "right_elbow": 166,
+    "left_elbow": 27,
+    "right_knee": 174,
+    "left_knee": 174
+   }
+  },
+  "action": {
+   "source": "manual",
+   "value": "걷다가 멈춘 듯 두 다리를 앞뒤로 엇갈려 섬"
+  },
+  "hands": {
+   "right": {
+    "source": "manual",
+    "value": "내려서 손가방을 듦"
+   },
+   "left": {
+    "source": "manual",
+    "value": "굽혀 올려 외투 깃 가까이에 둠"
+   }
+  }
+ },
+ "teaches": "두 다리가 엇갈릴 때 보라(오른다리)와 파랑(왼다리)을 끝까지 구분한다"
+}

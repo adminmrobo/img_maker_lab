@@ -1,0 +1,25 @@
+제작일: 2026-12-26
+제작도구: ChatGPT 이미지 생성 기능 (세부 모델 이름 미공개)
+대상: 시아 전체 14장: 25·20·33·23·27·30세 얼굴·전신 각 2장, 25세 귀걸이 없는 얼굴·전신 2장. 33세 얼굴 중복 파일은 1개로 통합.
+방법: 원본 이미지 제작 프롬프트를 유지하고 사용자 수정 기준(부드러운 턱선·나이 과장 방지)을 명시한 추가 영문 지시문을 끝에 붙여 지정 순서의 참고 그림을 입력하여 순차 생성. 최초 25세 기준 얼굴 및 전신부터 재생성하고 그 수정된 결과를 후속 연령과 귀걸이 변형에서 참조. 최초 33세 얼굴·전신 모두 재생성. 코드로 그림을 생성, 편집, 합성하지 않았음.
+검토: 전 장 정면·3/4·측면(얼굴) 또는 후면(전신)의 세 방향, 흰 배경, 글자 없음. 기본 버전 은색 귀걸이 유지, 변형 버전 은색 귀걸이 제거. 턱선은 기존보다 완만하나 일부 각도에서 턱끝이 좁게 보임. 33세 눈 밑 아주 옅은 선, 연령별 얼굴·체형 차이는 미세함. 25세 얼굴은 두 번째 생성본 채택. 기존 결과 보존.
+
+추가 지시문:
+
+IMPORTANT DESIGNER REVISION — this overrides every conflicting facial-shape or age instruction above: Sia must look like a naturally youthful adult woman at the stated age, retaining her elegant, calm, intelligent identity. Redraw the lower face as a gently oval, soft-cheeked adult face with a slightly shorter lower third, subtly fuller cheek volume and a smooth, broad, gently rounded U-shaped chin. The jaw must curve continuously into the chin, with NO pointed V-shape, acute corner, jutting chin or angular jaw. Avoid hollow or sunken cheeks, cheekbone shadow stripes, harsh contour shading, pronounced eye bags, wrinkles and nasolabial folds. Age is shown only by subtle maturity of eyes and very soft facial shading, never by making her look older than her actual stated age. Keep her original long straight black hair, gray eyes, characteristic features, and all other requested details, including whether earrings are present or specifically absent. Same face in all views. Preserve adult proportions.
+
+파일 목록:
+01 ref_sia_25_face.png 1536×1024
+02 ref_sia_25_body.png 1536×1024
+03 ref_sia_20_face.png 1536×1024
+04 ref_sia_20_body.png 1536×1024
+05 ref_sia_33_face.png 1536×1024
+06 ref_sia_33_body.png 1536×1024
+07 ref_sia_25_noearring_face.png 1536×1024
+08 ref_sia_25_noearring_body.png 1536×1024
+09 ref_sia_23_face.png 1536×1024
+10 ref_sia_23_body.png 1536×1024
+11 ref_sia_27_face.png 1536×1024
+12 ref_sia_27_body.png 1536×1024
+13 ref_sia_30_face.png 1536×1024
+14 ref_sia_30_body.png 1536×1024

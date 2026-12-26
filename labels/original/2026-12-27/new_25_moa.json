@@ -1,0 +1,277 @@
+{
+ "schema_version": "0.2",
+ "id": "new_25_moa",
+ "image": "originals/2026-12-27/new_25_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "back_screen_left",
+   "ko": "뒤쪽에서, 화면 왼쪽을 봄",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.0971,
+     0.0178,
+     0.9634,
+     0.9948
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4865,
+       0.1856
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5543,
+       0.1645
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4683,
+       0.1553
+      ],
+      "confidence": 0.97,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6453,
+       0.1958
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.516,
+       0.3247
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.5053,
+       0.3125
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.5347,
+       0.5272
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2545,
+       0.4699
+      ],
+      "confidence": 0.981,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6605,
+       0.7184
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2349,
+       0.3061
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 51,
+     "left_elbow": 160
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -59.7,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": null,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4865,
+     0.1856
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.977,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.866,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "바다에서 손 흔들기",
+  "source": "design"
+ },
+ "background": {
+  "value": "맑은 바다와 흰 모래",
+  "source": "design"
+ },
+ "outfit": {
+  "value": "단정한 원피스 수영복, 허리에 두른 하늘색 천",
+  "source": "design"
+ },
+ "expression": {
+  "value": "즐거움",
+  "intensity_percent": 65,
+  "source": "design"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#96b6cf",
+    "ratio": 0.293
+   },
+   {
+    "hex": "#e5ccc6",
+    "ratio": 0.27
+   },
+   {
+    "hex": "#8e929f",
+    "ratio": 0.15
+   },
+   {
+    "hex": "#a9cbdf",
+    "ratio": 0.147
+   },
+   {
+    "hex": "#f2ebe8",
+    "ratio": 0.139
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.857,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.278,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "new",
+  "edit_after": null
+ },
+ "review_note": "골반이 한 점으로 겹쳐 비움"
+}

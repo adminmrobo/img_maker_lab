@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "new_17_haru",
+ "image": "originals/2026-12-27/new_17_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.0137,
+     0.1258,
+     0.9225,
+     0.995
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.6436,
+       0.2958
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.6825,
+       0.2664
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.5975,
+       0.2704
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.7427,
+       0.2706
+      ],
+      "confidence": 0.904,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.5419,
+       0.2801
+      ],
+      "confidence": 0.805,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.82,
+       0.4295
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.4859,
+       0.4305
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.8711,
+       0.6215
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3576,
+       0.5818
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8016,
+       0.6722
+      ],
+      "confidence": 0.975,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.192,
+       0.5003
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.7382,
+       0.7812
+      ],
+      "confidence": 0.976,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.5105,
+       0.7771
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 83,
+     "left_elbow": 128
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 0.3,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -1.5,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.6436,
+     0.2958
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.869,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.909,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "발표하기",
+  "source": "design"
+ },
+ "background": {
+  "value": "무늬 없는 회색 벽의 발표장",
+  "source": "design"
+ },
+ "outfit": {
+  "value": "베이지 재킷, 흰 셔츠, 남색 체크 긴바지",
+  "source": "design"
+ },
+ "expression": {
+  "value": "자신 있는 웃음",
+  "intensity_percent": 60,
+  "source": "design"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#c0aaae",
+    "ratio": 0.338
+   },
+   {
+    "hex": "#533c53",
+    "ratio": 0.213
+   },
+   {
+    "hex": "#b79092",
+    "ratio": 0.2
+   },
+   {
+    "hex": "#dec9c9",
+    "ratio": 0.125
+   },
+   {
+    "hex": "#faeae2",
+    "ratio": 0.124
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.7,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.219,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "new",
+  "edit_after": null
+ },
+ "review_note": null
+}

@@ -1,0 +1,164 @@
+{
+ "id": "fewshot_534_haru",
+ "source_image": "fruitfly-lab-gpt-image-gallery/img/full/src_534_haru.webp",
+ "image_size": [
+  800,
+  1200
+ ],
+ "coordinate": "normalized_top_left",
+ "motion": {
+  "joints_coco17": {
+   "source": "auto (로컬 서버 막대 인형에서 읽음)",
+   "value": [
+    {
+     "name": "nose",
+     "xy": [
+      0.4808,
+      0.1991
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_shoulder",
+     "xy": [
+      0.7127,
+      0.3512
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_shoulder",
+     "xy": [
+      0.4447,
+      0.3512
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_elbow",
+     "xy": [
+      0.637,
+      0.6012
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_elbow",
+     "xy": [
+      0.4195,
+      0.5749
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_wrist",
+     "xy": [
+      0.3498,
+      0.6908
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_wrist",
+     "xy": [
+      0.3185,
+      0.6752
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_hip",
+     "xy": [
+      0.6767,
+      0.778
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_hip",
+     "xy": [
+      0.5,
+      0.7385
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_knee",
+     "xy": [
+      0.1959,
+      0.7805
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_knee",
+     "xy": [
+      0.1118,
+      0.7525
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_ankle",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ankle",
+     "xy": null,
+     "visible": false
+    }
+   ]
+  },
+  "shoulder_tilt_deg": {
+   "source": "computed",
+   "value": 0.0
+  },
+  "hip_tilt_deg": {
+   "source": "computed",
+   "value": 18.5
+  },
+  "joint_angles_deg": {
+   "source": "computed (화면 위 2차원 각도)",
+   "value": {
+    "right_elbow": 150,
+    "left_elbow": 126
+   }
+  },
+  "action": {
+   "source": "manual",
+   "value": "소파 끝에 두 무릎을 모아 앉음"
+  },
+  "hands": {
+   "right": {
+    "source": "manual",
+    "value": "허벅지 위에 둠"
+   },
+   "left": {
+    "source": "manual",
+    "value": "오른손 위로 겹쳐 둠"
+   }
+  }
+ },
+ "teaches": "앉은 자세에서 골반과 무릎의 높이가 비슷하다. 화면에 잘린 발목은 그리지 않는다"
+}

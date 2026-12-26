@@ -1,0 +1,172 @@
+{
+ "id": "fewshot_542_teacher",
+ "source_image": "fruitfly-lab-gpt-image-gallery/img/full/src_542_teacher.webp",
+ "image_size": [
+  800,
+  1200
+ ],
+ "coordinate": "normalized_top_left",
+ "motion": {
+  "joints_coco17": {
+   "source": "auto (로컬 서버 막대 인형에서 읽음)",
+   "value": [
+    {
+     "name": "nose",
+     "xy": [
+      0.5685,
+      0.1308
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_eye",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "right_ear",
+     "xy": null,
+     "visible": false
+    },
+    {
+     "name": "left_shoulder",
+     "xy": [
+      0.726,
+      0.1974
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_shoulder",
+     "xy": [
+      0.6142,
+      0.1892
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_elbow",
+     "xy": [
+      0.643,
+      0.3191
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_elbow",
+     "xy": [
+      0.5757,
+      0.3109
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_wrist",
+     "xy": [
+      0.4591,
+      0.3389
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_wrist",
+     "xy": [
+      0.4784,
+      0.264
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_hip",
+     "xy": [
+      0.6599,
+      0.4285
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_hip",
+     "xy": [
+      0.6262,
+      0.4302
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_knee",
+     "xy": [
+      0.5433,
+      0.6218
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_knee",
+     "xy": [
+      0.6671,
+      0.6333
+     ],
+     "visible": true
+    },
+    {
+     "name": "left_ankle",
+     "xy": [
+      0.4808,
+      0.8496
+     ],
+     "visible": true
+    },
+    {
+     "name": "right_ankle",
+     "xy": [
+      0.6779,
+      0.8364
+     ],
+     "visible": true
+    }
+   ]
+  },
+  "shoulder_tilt_deg": {
+   "source": "computed",
+   "value": 6.3
+  },
+  "hip_tilt_deg": {
+   "source": "computed",
+   "value": -4.2
+  },
+  "joint_angles_deg": {
+   "source": "computed (화면 위 2차원 각도)",
+   "value": {
+    "right_elbow": 66,
+    "left_elbow": 124,
+    "right_knee": 174,
+    "left_knee": 168
+   }
+  },
+  "action": {
+   "source": "manual",
+   "value": "옆으로 서서 고개를 숙이고 우산을 봄"
+  },
+  "hands": {
+   "right": {
+    "source": "manual",
+    "value": "굽혀 우산 손잡이를 잡음"
+   },
+   "left": {
+    "source": "manual",
+    "value": "앞으로 뻗어 우산을 받침"
+   }
+  }
+ },
+ "teaches": "옆모습에서는 어깨선과 골반선이 짧아지고 몸통이 좁아진다"
+}

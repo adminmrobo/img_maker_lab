@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-27",
+ "run": 1,
+ "base_revision": "r2",
+ "purpose": "원본 347장 라벨",
+ "inputs": [
+  "originals/2026-12-27"
+ ],
+ "output": "labels/original/2026-12-27",
+ "status": "완료"
+}

@@ -1,0 +1,263 @@
+{
+ "note": "design_input = 그림을 만들기 전에 정한 목표값. 완성 후 잰 값은 measured에 따로 적는다. 키, 등신, 너비 비율은 예시값. 너비 비율은 같은 인물의 25세를 1.00으로 둔 값.",
+ "items": [
+  {
+   "id": "ref_teacher_27_face",
+   "file": "ref_teacher_27_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 27,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 부드러운 턱선(턱끝이 조금 좁음)",
+   "age_features": "25세와 거의 같고 눈매가 조금 차분함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_27_body",
+   "file": "ref_teacher_27_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 27,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 부드러운 턱선(턱끝이 조금 좁음)",
+   "age_features": "25세와 거의 같고 눈매가 조금 차분함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "어깨와 몸통이 조금 더 단단해짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.01,
+    "waist": 1.02,
+    "hip": 1.01
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 183,
+    "trouser_width_vs_25": 1.011,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_30_face",
+   "file": "ref_teacher_30_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 30,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 부드러운 턱선(턱끝이 조금 좁음)",
+   "age_features": "눈매가 조금 가늘고 차분함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_30_body",
+   "file": "ref_teacher_30_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 30,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 부드러운 턱선(턱끝이 조금 좁음)",
+   "age_features": "눈매가 조금 가늘고 차분함",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "골격이 자리 잡고 흉곽·허리·골반·위팔이 조금 넓어짐",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.02,
+    "waist": 1.05,
+    "hip": 1.03
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 194,
+    "trouser_width_vs_25": 1.072,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_33_face",
+   "file": "ref_teacher_33_face.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 33,
+   "sheet": "face",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "side"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 부드러운 턱선(턱끝이 조금 좁음)",
+   "age_features": "눈매가 가늘고 차분함, 25세와 차이는 작음",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": null,
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  },
+  {
+   "id": "ref_teacher_33_body",
+   "file": "ref_teacher_33_body.png",
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "age": 33,
+   "sheet": "body",
+   "views_left_to_right": [
+    "front",
+    "three_quarter",
+    "back"
+   ],
+   "identity_keep": [
+    "짙은 남색 단발",
+    "차분하고 가는 회색 눈",
+    "또렷한 코"
+   ],
+   "removed": [
+    "머리의 연필(핀)"
+   ],
+   "face_shape": "긴 달걀형, 부드러운 턱선(턱끝이 조금 좁음)",
+   "age_features": "눈매가 가늘고 차분함, 25세와 차이는 작음",
+   "height_cm_example": 170,
+   "heads_tall_target": 7.4,
+   "shoulders": "곧고 조금 넓은 어깨",
+   "build": "키가 크고 곧은 체격",
+   "build_at_age": "체격이 가장 단단하고 몸통·팔·허벅지에 무게감이 있음",
+   "width_ratio_vs_25_example": {
+    "shoulder": 1.03,
+    "waist": 1.08,
+    "hip": 1.05
+   },
+   "outfit": "무늬 없는 회색 티셔츠, 짙은 회색 긴바지, 흰 운동화",
+   "expression": "무표정",
+   "ai_generated": true,
+   "label_source": "manual (완성 그림을 보고 적음), 체형 목표는 design",
+   "measured": {
+    "trouser_width_px": 203,
+    "trouser_width_vs_25": 1.122,
+    "source": "computed"
+   },
+   "review_status": "accepted",
+   "variant": "default",
+   "optional": {}
+  }
+ ]
+}
