@@ -16,7 +16,7 @@
 | Illustration | 화면 비율 | 원본 크기 |
 | Character | 나이, 비율, 머리, 눈 | 캐릭터 고정값 |
 | Outfit · Pose · Background | 옷, 자세, 장소 | 원본을 보고 적음(`scenes.txt`) |
-| Expression | 표정과 세기 | 라벨 |
+| Expression | 표정과 세기, 눈·눈썹·입·고개의 모양 | 라벨(`faces`) |
 | Camera | 샷, 높이, 몸 방향, 시선, 크기와 위치 | 라벨과 좌표 |
 | Light and color | 밝기, 채도, 주요 색 | 도구로 뽑은 값 |
 | Art style · Signs | 화풍, 글자 막기 | 공통 문장 |

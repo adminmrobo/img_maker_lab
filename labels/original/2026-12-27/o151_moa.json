@@ -258,5 +258,123 @@
   "group": "set_2",
   "edit_after": "리본 좌우 뒤집음"
  },
- "review_note": null
+ "review_note": null,
+ "faces": [
+  {
+   "character": "moa",
+   "view": "side",
+   "source": "manual",
+   "contour": [
+    [
+     0.2485,
+     0.3224
+    ],
+    [
+     0.2089,
+     0.3548
+    ],
+    [
+     0.2397,
+     0.3842
+    ],
+    [
+     0.2441,
+     0.393
+    ],
+    [
+     0.2601,
+     0.4001
+    ],
+    [
+     0.2573,
+     0.4106
+    ],
+    [
+     0.2794,
+     0.4342
+    ],
+    [
+     0.2988,
+     0.4536
+    ],
+    [
+     0.3235,
+     0.453
+    ],
+    [
+     0.3985,
+     0.4389
+    ]
+   ],
+   "brows": [
+    [
+     [
+      0.2636,
+      0.2548
+     ],
+     [
+      0.3059,
+      0.243
+     ],
+     [
+      0.35,
+      0.24
+     ]
+    ]
+   ],
+   "eyes": [
+    {
+     "top": [
+      [
+       0.2953,
+       0.3077
+      ],
+      [
+       0.3412,
+       0.2959
+      ],
+      [
+       0.3897,
+       0.2812
+      ]
+     ],
+     "bottom": null,
+     "iris": null,
+     "open": 0
+    }
+   ],
+   "nose": [
+    0.2089,
+    0.3548
+   ],
+   "mouth": {
+    "line": [
+     [
+      0.2601,
+      0.4018
+     ],
+     [
+      0.2883,
+      0.3959
+     ],
+     [
+      0.3104,
+      0.38
+     ]
+    ],
+    "lower": null
+   },
+   "measure": {
+    "head_roll_deg": null,
+    "eye_open": 0,
+    "iris_shift": null,
+    "brow_inner_up_deg": null,
+    "brow_height": null,
+    "corner_lift": 0.05,
+    "mouth_open": 0,
+    "corner_lift_note": "profile_estimate",
+    "mouth_round": false
+   }
+  }
+ ]
 }

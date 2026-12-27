@@ -1,5 +1,6 @@
 """완성된 그림의 라벨과 장면 문장(scenes.txt)으로 글만으로 완결되는 프롬프트를 만든다. 저장소 맨 위에서 python tools/make_prompts.py"""
 import json,re,colorsys
+from face_text import comment
 DAY='2026-12-27';P=f'prompts/original/{DAY}'
 S={l.split('|')[0]:l.rstrip('\n').split('|')[1:] for l in open(f'{P}/scenes.txt',encoding='utf-8') if l.strip()}
 LB=[json.loads(l) for l in open(f'labels/original/{DAY}/all.jsonl',encoding='utf-8')]
@@ -30,6 +31,11 @@ def light(x):
     b,s=x['brightness']['value'],x['saturation']['value']
     return ('dark, moody lighting' if b<.38 else 'bright, airy lighting' if b>.75 else 'balanced soft lighting')+', '+('vivid colors' if s>.5 else 'muted, gentle colors' if s<.22 else 'natural, clear colors')
 AN=re.compile(r',? ?seen from (a very low angle|a low angle|slightly above|above)(?! the)')
+def face(x):
+    o=[]
+    for f in x['faces']:
+        t='; '.join(r[2] for r in comment(f)[0]);o.append((f"The {COL[f['character']]} woman: {t}." if len(x['faces'])>1 else t[0].upper()+t[1:]+'.'))
+    return ' '.join(o)
 if __name__=='__main__':
     out=[]
     for x in LB:
@@ -44,7 +50,7 @@ if __name__=='__main__':
         else:
             who=f"Characters: {'two' if len(ch)==2 else 'three'} original fictional adult women, each 20 years old, with adult faces, soft oval jaws and adult proportions of about 7 heads tall. "+' '.join(f"The {COL[a]} woman has {CH[a]}." for a in ch);fr=''
         e=x['expression'];lv=e['intensity_percent'];pal=list(dict.fromkeys(cname(z['hex']) for z in x['palette']['value']))[:4]
-        L=[f'Illustration, {RT[rt]}.',who,'Outfit: '+ou+'.','Pose: '+po+'.',f"Expression: {EX[e['value']]}; {'subtle' if lv<=30 else 'clear' if lv<=60 else 'strong'} intensity.",'Camera: '+', '.join(z for z in cm if z)+'.'+fr,'Background: '+bg+'.',f"Light and color: {light(x)}. Main colors: {', '.join(pal)}.",'Art style: polished modern anime illustration, thin delicate line art, smooth blended shading with soft gradients, fine hair strands with gentle highlights, detailed fabric texture.','Signs, screens, clothing and surfaces are plain and unmarked.']
+        L=[f'Illustration, {RT[rt]}.',who,'Outfit: '+ou+'.','Pose: '+po+'.',f"Expression: {EX[e['value']]}; {'subtle' if lv<=30 else 'clear' if lv<=60 else 'strong'} intensity. {face(x)}",'Camera: '+', '.join(z for z in cm if z)+'.'+fr,'Background: '+bg+'.',f"Light and color: {light(x)}. Main colors: {', '.join(pal)}.",'Art style: polished modern anime illustration, thin delicate line art, smooth blended shading with soft gradients, fine hair strands with gentle highlights, detailed fabric texture.','Signs, screens, clothing and surfaces are plain and unmarked.']
         out.append(dict(key=k,ratio=RT[rt],prompt='\n'.join(L)))
     assert len(out)==len(S)==347
     with open(f'{P}/prompts.jsonl','w',encoding='utf-8') as f:
