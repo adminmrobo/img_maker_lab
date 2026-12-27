@@ -6,8 +6,7 @@
  "tool": "ChatGPT 이미지 생성 기능(세부 모델명 미확인)",
  "inputs": [
   "refs/gallery 20세 얼굴·전신",
-  "refs/style(새 장면 37장)",
-  "공개하지 않는 샘플(310장)"
+  "refs/style(새 장면 37장)"
  ],
  "output": "originals/2026-12-27",
  "format": "WebP 품질 92, 1024x1536(원본 PNG는 따로 보관)",

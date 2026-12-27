@@ -34,12 +34,11 @@ for f in ('lab1','lab2','lab3','labn'):
         p=l.rstrip('\n').split('|');L[('n' if f=='labn' else '')+(p[0] if p[0][0]=='S' or f=='labn' else p[0].zfill(3))]=p[1:]
 JB={}
 for n in range(1,6):
-    for j in json.load(open(glob.glob(f'{a.packs}/samplepack/이미지_제작_{n}_*장')[0]+'/jobs.json')):JB[j['key']]=(f'set_{n}',j)
+    for j in json.load(open(glob.glob(f'{a.packs}/*pack/이미지_제작_{n}_*장')[0]+'/jobs.json')):JB[j['key']]=(f'set_{n}',j)
 NP=f'{a.packs}/newpack/새_장면_37장'
 for j in json.load(open(NP+'/jobs.json')):JB[j['key']]=('new',j)
 ED={j['key']:j for j in json.load(open(f'{a.packs}/redo/다시_만들기_13장/jobs.json'))}
 FX={r['파일'][:-4]:r['고친 내용'] for r in csv.DictReader(open(a.final,encoding='utf-8-sig'))}
-def pubref(r):return 'unpublished_sample' if r.startswith('samples/') else r.replace('pose/','pose_guide/')
 for d in (f'labels/original/{DAY}',f'structure/{DAY}',f'prompts/original/{DAY}/pose_guide'):os.makedirs(f'{ROOT}/{d}',exist_ok=True)
 rows=[];PR=[];ALL=[]
 for k in sorted(R):
@@ -88,20 +87,10 @@ for k in sorted(R):
         b=p['box']['value'];e.rectangle((b[0]*W,b[1]*H,b[2]*W,b[3]*H),outline=C['t'],width=4)
         if q[0]:e.line((q[0][0]-9,q[0][1],q[0][0]+9,q[0][1]),fill=C['la'],width=3);e.line((q[0][0],q[0][1]-9,q[0][0],q[0][1]+9),fill=C['la'],width=3)
     m.quantize(32).save(D+'/s3_motion.png');c2.quantize(16).save(D+'/s4_composition.png')
-    # --- 프롬프트
-    steps=[]
-    if k in ED and ED[k]['type']=='new':steps.append(dict(step='generate',prompt=ED[k]['prompt'],references=[pubref(r) for r in ED[k]['refs']]))
-    else:
-        steps.append(dict(step='generate',prompt=j['prompt'],references=[pubref(r) for r in j['refs']]))
-        if k in ED:steps.append(dict(step='edit',prompt=ED[k]['prompt'],references=['result of the previous step']))
-        elif FX.get(k):steps.append(dict(step='post_process',note=FX[k]))
-    PR.append(dict(key=k,ratio=j.get('ratio','vertical 2:3'),steps=steps))
     if new:Image.open(f'{NP}/{j["refs"][0]}').save(f'{ROOT}/prompts/original/{DAY}/pose_guide/{k}.png')
     rows.append([k,'·'.join(KO[c] for c in ch),SHOT[s[0]][1],HGT[s[1]][1],DIR[s[2]][1],GAZE[s[3]][1],T['action'],T['background'],T['outfit'],T['expression'],T['pct'],FX.get(k,''),REVIEW.get(k,'')])
 with open(f'{ROOT}/labels/original/{DAY}/index.csv','w',encoding='utf-8-sig',newline='') as f:
     w=csv.writer(f);w.writerow('파일,인물,샷,카메라 높이,몸 방향,시선,동작,배경,의상,표정,표정 세기(%),고친 내용,확인할 점'.split(','));w.writerows(rows)
 with open(f'{ROOT}/labels/original/{DAY}/all.jsonl','w',encoding='utf-8') as f:
     for x in ALL:f.write(json.dumps(x,ensure_ascii=False)+'\n')
-with open(f'{ROOT}/prompts/original/{DAY}/prompts.jsonl','w',encoding='utf-8') as f:
-    for x in PR:f.write(json.dumps(x,ensure_ascii=False)+'\n')
 print(len(ALL),sum(len(x['people']) for x in ALL),sum(z['visible'] for x in ALL for p in x['people'] for z in p['joints_coco17']['value']))
