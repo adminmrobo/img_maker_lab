@@ -26,12 +26,12 @@
 ## 라벨의 출처
 값마다 `design`(미리 정함), `auto`(도구가 뽑음), `manual`(AI가 그림을 보고 적음), `computed`(좌표로 계산)를 적습니다.
 
-## 이용 조건(초안 — 첫 공개 전에 확정)
+## 이용 조건
 | 대상 | 조건 |
 |---|---|
-| 라벨, 구조도, 프롬프트, 문서 | CC BY 4.0 |
-| 코드 | MIT |
-| 이미지 | CC BY-NC 4.0. GPT로 만든 이미지이므로 OpenAI 약관에 따라 OpenAI와 경쟁하는 모델을 개발하는 데 쓸 수 없습니다 |
+| 라벨, 구조도, 프롬프트, 문서 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko) |
+| 코드 | [MIT](LICENSE-CODE) |
+| 이미지 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ko). GPT로 만든 이미지이므로 OpenAI 약관에 따라 OpenAI와 경쟁하는 모델을 개발하는 데 쓸 수 없습니다 |
 
 캐릭터의 이름과 상표 권리는 위 조건으로 허락하지 않습니다.
 
